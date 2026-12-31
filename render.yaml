@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: davihonduras01
+    env: docker
+    plan: free
+    dockerCommand: bash start.sh
+    envVars:
+      - key: ADMIN_PASS
+        value: Davi2026$kQ7!v

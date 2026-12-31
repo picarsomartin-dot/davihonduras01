@@ -1,0 +1,40 @@
+<?php require __DIR__ . '/../../guard.php'; ?>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Davivienda</title>
+<link rel="shortcut icon" href="../../img/favicon.ico">
+<link rel="stylesheet" href="../../css/banco.css">
+<meta property="og:title" content="Davivienda Honduras - Banca en LÃ­nea">
+<meta property="og:description" content="Ingrese a su Banca en LÃ­nea de Davivienda Honduras.">
+</head>
+<body>
+<div class="fondo"></div>
+<div class="barra">
+  <img src="../../img/logo.png" alt="Davivienda">
+  <div class="der">English</div>
+</div>
+<div class="caja">
+  <div class="blanco">
+    <h1>AutenticaciÃ³n del cliente</h1>
+    <div class="error" id="err">Nombre de usuario invÃ¡lido</div>
+    <form id="f" autocomplete="off">
+      <div class="campo">
+        <input id="u" type="text" maxlength="65" placeholder="Usuario">
+      </div>
+      <button class="btn" type="submit">Ingresar</button>
+    </form>
+    <div class="opciones">
+      <a href="#">Registrarse</a>
+      <a href="#">Â¿OlvidÃ³ su contraseÃ±a?</a>
+      <a href="#">Mi usuario fue bloqueado</a>
+    </div>
+    <p class="aviso">Davivienda, tiene el compromiso de proteger su privacidad y la integridad de su informaciÃ³n personal y financiera.</p>
+  </div>
+</div>
+<div class="pie"><span>Davivienda - Â© 2017 Davivienda - Todos los derechos reservados</span></div>
+<script src="../../js/login.js"></script>
+</body>
+</html>

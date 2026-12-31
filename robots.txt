@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://davihonduras01.up.railway.app/sitemap.xml
